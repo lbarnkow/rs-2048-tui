@@ -1,0 +1,24 @@
+[package]
+name = "rs-2048-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+#  Random number generators and other randomness functionality.
+rand = "0.9"
+
+# An error report handler for panics and eyre::Reports for colorful,
+# consistent, and well formatted error reports for all kinds of errors.
+color-eyre = "0.6"
+
+# A crossplatform terminal library for manipulating terminals.
+crossterm = "0.28"
+
+# A library that's all about cooking up terminal user interfaces
+ratatui = "=0.29.0"
+
+[workspace.lints.clippy]
+pedantic = "warn"
+
+[lints]
+workspace = true
